@@ -5,4 +5,5 @@ Welcome to the Data-science-python wiki!
 * Aprendizaje automático
 
 Datasets
-Imágenes: http://tinyurl.com/images-domestic-animals
+* Imágenes: http://tinyurl.com/images-domestic-animals
+* Pintores: http://file.biolab.si/images/Paintings.zip
