@@ -3,3 +3,6 @@ Welcome to the Data-science-python wiki!
 * Librerías fundamentales: Pandas, matplotlib
 * Chatbots
 * Aprendizaje automático
+
+Datasets
+Imágenes: http://tinyurl.com/images-domestic-animals
